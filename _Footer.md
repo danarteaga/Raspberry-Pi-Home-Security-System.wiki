@@ -1,1 +1,1 @@
-Created by: Dan Arteaga
+Please see http://danarteaga.x10host.com/index.html for a full tutorial!
